@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+:root {
+  height: 100%;
+}
+
+body {
+  @apply bg-background text-slate-100 antialiased;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+.radar-grid {
+  background-image: radial-gradient(circle at center, rgba(15, 118, 110, 0.2) 0, transparent 55%),
+    repeating-radial-gradient(circle at center, rgba(15, 118, 110, 0.35), rgba(15, 118, 110, 0.35) 1px, transparent 1px, transparent 24px),
+    linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8));
+  background-blend-mode: screen;
+}
+
+.radar-overlay {
+  background-image: repeating-linear-gradient(
+      0deg,
+      rgba(15, 23, 42, 0.6),
+      rgba(15, 23, 42, 0.6) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(15, 23, 42, 0.6),
+      rgba(15, 23, 42, 0.6) 1px,
+      transparent 1px,
+      transparent 16px
+    );
+}
+
